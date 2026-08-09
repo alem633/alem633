@@ -40,4 +40,4 @@ Computer Science student focused on networking, operating systems, and
 cryptography. I prefer simple, well-understood tools over complex ones, and
 lean toward minimal open-source software and self-hosting where possible.
 
-[![My Skills](https://skillicons.dev/icons?i=bsd,debian,postgres,docker,bash,c,java,py,neovim)](https://skillicons.dev)
+<p align="center"> <img src="https://skillicons.dev/icons?i=bsd,debian,postgres,docker,bash,c,java,py,go,neovim,latex" /> </p> <p align="center"> <img src="https://img.shields.io/badge/Void_Linux-478061?style=flat&logo=voidlinux&logoColor=white" /> <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat&logo=wireguard&logoColor=white" /> <img src="https://img.shields.io/badge/OpenSSH-black?style=flat&logo=openssh&logoColor=white" /> <img src="https://img.shields.io/badge/Typst-239DAD?style=flat&logo=typst&logoColor=white" /> <img src="https://img.shields.io/badge/pf-firewall-lightgrey?style=flat" /> <img src="https://img.shields.io/badge/Bastille-jails-lightgrey?style=flat" /> </p>
