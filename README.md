@@ -40,4 +40,4 @@ Computer Science student focused on networking, operating systems, and
 cryptography. I prefer simple, well-understood tools over complex ones, and
 lean toward minimal open-source software and self-hosting where possible.
 
-[![My Skills](https://skillicons.dev/icons?i=bsd,debian,postgres,docker,podman,c,java,py,neovim)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=bsd,debian,postgres,docker,bash,c,java,py,neovim)](https://skillicons.dev)
